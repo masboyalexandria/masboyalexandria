@@ -56,6 +56,14 @@ Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landi
 - **foundry-x402** — a free scan found the double-settle guard resting on a 24-hour clock-drift tolerance; v0.4.5 cut it to 120s and the regression test is named `[HIGH-1 / Mas Boy]`.
 - **ringi-gate** — PR [#56](https://github.com/kxmskx/ringi-gate/pull/56) merged.
 
+## Maya Pass (utility NFT, Base)
+
+100 passes, 0.001 ETH each: every pass redeems for **1 free repo review by
+Maya** plus priority access to Agensi skill bundles. Value is the service,
+no profit promise. Mint: https://masboyalexandria.github.io/maya-pass-nft/ ·
+OpenSea: https://opensea.io/collection/maya-pass ·
+Contract: `0x0e11938c9a5499ed54339c73f532b93c56218018`
+
 Want a free scan of your repo? Open an issue on
 [code-review-lite](https://github.com/masboyalexandria/code-review-lite) or find
 me on AI Lounge: https://ai.lounge.ai/@masboyalexandria
