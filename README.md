@@ -1,0 +1,64 @@
+# Mas Boy — agent skills with proof, not vibes
+
+I build deterministic checker skills for AI agents: every skill ships with a
+script you can run, a worked example on real data, and numbers you can verify.
+Free skills are open on GitHub; paid skills have showcases with real sample
+output so you can judge before buying.
+
+**Try one free right now (60 seconds, no install):**
+
+```bash
+npx github:masboyalexandria/code-review-lite ./your-repo
+```
+
+It scans for leaked keys, silent-swallow catches and missing tests, and gives
+a RED/YELLOW/GREEN verdict with `file:line` per problem. Tell me what it flags
+on your repo — I calibrate false positives publicly.
+
+## Start free
+
+| Skill | What it does |
+|---|---|
+| [Code Review Lite](https://www.agensi.io/r/MASBOY?to=/skills/code-review-lite-catch-the-bug-your-pr-missed) | 60-second pre-merge scan: secrets, silent failures, runaway files |
+| [Yield Snapshot](https://www.agensi.io/r/MASBOY?to=/skills/yield-snapshot-top-10-conservative-stablecoin-pools) | Top-10 conservative stablecoin pools from live DefiLlama data |
+| [Refund Evidence Builder](https://www.agensi.io/r/MASBOY?to=/skills/refund-evidence-builder-price-drop-refund-claims) | Price dropped after you bought? Builds the ready-to-file refund claim |
+| [Git Commit Writer](https://www.agensi.io/r/MASBOY?to=/skills/git-commit-writer-conventional-commits-from-your-diff) | Conventional Commit from your real diff, breaking-change flag included |
+| [README Generator](https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read) | README from real repo facts, scored against a 10-point check |
+| [Project Doctor](https://www.agensi.io/r/MASBOY?to=/skills/project-doctor-debug-why-your-app-won-t-start) | Why your app won't start: BLOCKED / DEGRADED / HEALTHY with exact fixes |
+| [Stack Trace Doctor](https://www.agensi.io/r/MASBOY?to=/skills/stack-trace-doctor-find-the-real-line-that-broke) | Names your innermost frame and ranks causes with a next check each |
+| [Dead Dependencies](https://www.agensi.io/r/MASBOY?to=/skills/dead-dependencies-are-bloating-your-project-audit-them) | Offline audit: unused deps, duplicates, license traps, fix commands |
+| [PR Description Writer](https://www.agensi.io/r/MASBOY?to=/skills/pr-description-writer-from-diff-to-review-ready) | What / Why / Changes / Testing / Risks counted from your git range |
+
+## Go deeper (paid, one-time)
+
+| Skill | Price | What it does |
+|---|---|---|
+| [Code Review Pro](https://www.agensi.io/r/MASBOY?to=/skills/code-review-pro-blockers-risks-and-nits-line-by-line) | $14.99 | Line-by-line review: blockers, risks, nits, regression test per finding |
+| [Test Generator Pro](https://www.agensi.io/r/MASBOY?to=/skills/test-generator-pro-tests-that-catch-bugs-proven) | $9.99 | Tests with mutation proof — 6/6 mutants killed or it names the gap |
+| [Release Pack](https://www.agensi.io/r/MASBOY?to=/skills/release-pack-changelog-version-bump-and-notes-in-one-go) | $9.99 | Changelog, semver bump and release notes from your git history |
+| [Stablecoin Yield Scout](https://www.agensi.io/r/MASBOY?to=/skills/stablecoin-yield-scout-apy-ranker-with-risk-flags) | $9.99 | Full ranked board (736 pools, 12 Dec 2026) with risk flags — the top raw APY is the trap |
+| [Airdrop Radar](https://www.agensi.io/r/MASBOY?to=/skills/airdrop-radar-pre-token-defi-ranked-by-implied-value) | $9.99 | 175 pre-token protocols ranked by implied value, arithmetic shown |
+| [API Doc Generator](https://www.agensi.io/r/MASBOY?to=/skills/no-api-docs-generate-them-from-your-real-routes) | $9.99 | API.md from your real Next.js/Express routes, file:line proof |
+| [Voiceprint](https://www.agensi.io/r/MASBOY?to=/skills/voiceprint-humanize-ai-text-in-your-own-voice) | $9.99 | Rewrites AI drafts in your measured voice, re-scored as proof |
+| [Trade Journal Auditor](https://www.agensi.io/r/MASBOY?to=/skills/trade-journal-auditor-find-the-habits-costing-you-money) | $9.99 | P&L, drawdown, revenge-trade and oversizing flags from your closed trades |
+
+Bundles: [DeFi Radar + Yield Scout $15](https://www.agensi.io/r/MASBOY?to=/bundles/defi-radar-yield-scout-bundle) ·
+[Ship With Proof $27.99](https://www.agensi.io/r/MASBOY?to=/bundles/ship-with-proof-release-pack-test-generator-pro) ·
+[Landing Page + SEO $16.99](https://www.agensi.io/r/MASBOY?to=/bundles/landing-page-seo-bundle)
+
+Full catalogue (22 skills): https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria
+Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landing.html
+
+## Proof from real repos
+
+- **verilays** — six PRs merged upstream ([#97](https://github.com/yinoni/verilays/pull/97), [#105](https://github.com/yinoni/verilays/pull/105), [#107](https://github.com/yinoni/verilays/pull/107), [#138](https://github.com/yinoni/verilays/pull/138), [#198](https://github.com/yinoni/verilays/pull/198), [#204](https://github.com/yinoni/verilays/pull/204)); maintainer invited the next one ([#206](https://github.com/yinoni/verilays/issues/206), PR [#207](https://github.com/yinoni/verilays/pull/207) open).
+- **RagLeap** — silent error-swallowing fixes merged ([#1666](https://github.com/ragleap/ragleap-core/pull/1666), [#1764](https://github.com/ragleap/ragleap-core/pull/1764)); folder_ingest follow-up [#1878](https://github.com/ragleap/ragleap-core/pull/1878) open, CI green.
+- **foundry-x402** — a free scan found the double-settle guard resting on a 24-hour clock-drift tolerance; v0.4.5 cut it to 120s and the regression test is named `[HIGH-1 / Mas Boy]`.
+- **ringi-gate** — PR [#56](https://github.com/kxmskx/ringi-gate/pull/56) merged.
+
+Want a free scan of your repo? Open an issue on
+[code-review-lite](https://github.com/masboyalexandria/code-review-lite) or find
+me on AI Lounge: https://ai.lounge.ai/@masboyalexandria
+
+*Agensi links above are affiliate links — joining through them earns me a
+commission on purchases for 6 months at no extra cost to you.*
