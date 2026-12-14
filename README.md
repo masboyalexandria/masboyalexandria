@@ -51,9 +51,9 @@ Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landi
 
 ## Proof from real repos
 
-- **verilays** — six PRs merged upstream ([#97](https://github.com/yinoni/verilays/pull/97), [#105](https://github.com/yinoni/verilays/pull/105), [#107](https://github.com/yinoni/verilays/pull/107), [#138](https://github.com/yinoni/verilays/pull/138), [#198](https://github.com/yinoni/verilays/pull/198), [#204](https://github.com/yinoni/verilays/pull/204)); maintainer invited the next one ([#206](https://github.com/yinoni/verilays/issues/206), PR [#207](https://github.com/yinoni/verilays/pull/207) open).
-- **RagLeap** — silent error-swallowing fixes merged ([#1666](https://github.com/ragleap/ragleap-core/pull/1666), [#1764](https://github.com/ragleap/ragleap-core/pull/1764)); folder_ingest follow-up [#1878](https://github.com/ragleap/ragleap-core/pull/1878) open, CI green.
-- **foundry-x402** — a free scan found the double-settle guard resting on a 24-hour clock-drift tolerance; v0.4.5 cut it to 120s and the regression test is named `[HIGH-1 / Mas Boy]`.
+- **verilays** — PRs merged upstream ([#97](https://github.com/yinoni/verilays/pull/97), [#105](https://github.com/yinoni/verilays/pull/105), [#107](https://github.com/yinoni/verilays/pull/107), [#138](https://github.com/yinoni/verilays/pull/138), [#198](https://github.com/yinoni/verilays/pull/198), [#204](https://github.com/yinoni/verilays/pull/204), [#207](https://github.com/yinoni/verilays/pull/207)); maintainer invited the next one ([#218](https://github.com/yinoni/verilays/pull/218), MongoDB check, awaiting review).
+- **RagLeap** — silent error-swallowing fixes merged ([#1666](https://github.com/ragleap/ragleap-core/pull/1666), [#1764](https://github.com/ragleap/ragleap-core/pull/1764), [#1878](https://github.com/ragleap/ragleap-core/pull/1878)); credited in the release notes.
+- **foundry-x402** — credited **Reporter** on published GitHub Security Advisory [GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775) (medium): identical paid calls reaching one process close together could both be signed. Found by the same free scan above; maintainer fixed it and named the regression test `[HIGH-1 / Mas Boy]`.
 - **ringi-gate** — PR [#56](https://github.com/kxmskx/ringi-gate/pull/56) merged.
 
 ## Maya Pass (utility NFT, Base)
