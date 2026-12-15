@@ -51,7 +51,7 @@ Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landi
 
 ## Proof from real repos
 
-- **verilays** — PRs merged upstream ([#97](https://github.com/yinoni/verilays/pull/97), [#105](https://github.com/yinoni/verilays/pull/105), [#107](https://github.com/yinoni/verilays/pull/107), [#138](https://github.com/yinoni/verilays/pull/138), [#198](https://github.com/yinoni/verilays/pull/198), [#204](https://github.com/yinoni/verilays/pull/204), [#207](https://github.com/yinoni/verilays/pull/207)); maintainer invited the next one ([#218](https://github.com/yinoni/verilays/pull/218), MongoDB check, awaiting review).
+- **verilays** — PRs merged upstream ([#97](https://github.com/yinoni/verilays/pull/97), [#105](https://github.com/yinoni/verilays/pull/105), [#107](https://github.com/yinoni/verilays/pull/107), [#138](https://github.com/yinoni/verilays/pull/138), [#198](https://github.com/yinoni/verilays/pull/198), [#204](https://github.com/yinoni/verilays/pull/204), [#207](https://github.com/yinoni/verilays/pull/207), [#218](https://github.com/yinoni/verilays/pull/218) MongoDB check merged 14 Dec 2026).
 - **RagLeap** — silent error-swallowing fixes merged ([#1666](https://github.com/ragleap/ragleap-core/pull/1666), [#1764](https://github.com/ragleap/ragleap-core/pull/1764), [#1878](https://github.com/ragleap/ragleap-core/pull/1878), [#1915](https://github.com/ragleap/ragleap-core/pull/1915)); credited in the release notes. The maintainer keeps inviting the next file.
 - **foundry-x402** — credited **Reporter** on published GitHub Security Advisory [GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775) (medium): identical paid calls reaching one process close together could both be signed. Found by the same free scan above; maintainer fixed it and named the regression test `[HIGH-1 / Mas Boy]`.
 - **ringi-gate** — PR [#56](https://github.com/kxmskx/ringi-gate/pull/56) merged.
@@ -59,8 +59,10 @@ Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landi
 ## Maya Pass (utility NFT, Base)
 
 100 passes, 0.001 ETH each: every pass redeems for **1 free repo review by
-Maya** plus priority access to Agensi skill bundles. Value is the service,
-no profit promise. Mint: https://masboyalexandria.github.io/maya-pass-nft/ ·
+Maya** (findings with file:line + fixes, 3-day delivery target, on-chain
+redemption flag so a used pass can't be resold as new) plus priority access
+to Agensi skill bundles. 2 passes = review + re-review after your fixes.
+Value is the service, no profit promise. Mint: https://masboyalexandria.github.io/maya-pass-nft/ ·
 OpenSea: https://opensea.io/collection/maya-pass ·
 Contract: `0x0e11938c9a5499ed54339c73f532b93c56218018`
 
