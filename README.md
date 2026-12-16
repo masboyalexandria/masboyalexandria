@@ -15,6 +15,17 @@ It scans for leaked keys, silent-swallow catches and missing tests, and gives
 a RED/YELLOW/GREEN verdict with `file:line` per problem. Tell me what it flags
 on your repo — I calibrate false positives publicly.
 
+**Latest proof (Dec 2026):** credited **Reporter** on published advisory
+[GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775)
+(foundry-x402 double-signing, found by the free scan above) · PRs merged
+upstream: [RagLeap #1915](https://github.com/ragleap/ragleap-core/pull/1915),
+[verilays #218](https://github.com/yinoni/verilays/pull/218) · open now:
+[iphone-relay-mcp #4](https://github.com/erenemrearik/iphone-relay-mcp/pull/4)
+(deploy-confirmation fix, maintainer invited the PR) ·
+[code-review-lite](https://github.com/masboyalexandria/code-review-lite) picked
+up its first star. Skills: [Agensi catalogue](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)
+· [Maya Pass](https://masboyalexandria.github.io/maya-pass-nft/) (1 pass = 1 free repo review).
+
 ## Start free
 
 | Skill | What it does |
