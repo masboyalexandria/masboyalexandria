@@ -15,16 +15,28 @@ It scans for leaked keys, silent-swallow catches and missing tests, and gives
 a RED/YELLOW/GREEN verdict with `file:line` per problem. Tell me what it flags
 on your repo — I calibrate false positives publicly.
 
-**Latest proof (Dec 2026):** credited **Reporter** on published advisory
-[GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775)
-(foundry-x402 double-signing, found by the free scan above) · PRs merged
-upstream: [RagLeap #1915](https://github.com/ragleap/ragleap-core/pull/1915),
-[verilays #218](https://github.com/yinoni/verilays/pull/218) · open now:
-[iphone-relay-mcp #4](https://github.com/erenemrearik/iphone-relay-mcp/pull/4)
-(deploy-confirmation fix, maintainer invited the PR) ·
-[code-review-lite](https://github.com/masboyalexandria/code-review-lite) picked
-up its first star. Skills: [Agensi catalogue](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)
-· [Maya Pass](https://masboyalexandria.github.io/maya-pass-nft/) (1 pass = 1 free repo review).
+**Latest proof (17–18 Dec 2026):**
+
+- [Oxylabs web-api-mcp #53](https://github.com/oxylabs/web-api-mcp/issues/53) —
+  maintainer confirmed the `.env` / `OXYLABS_BASE_URL` API-key redirect on
+  17 Dec, fix in progress.
+- [aibtc-mcp-server #911](https://github.com/aibtcdev/aibtc-mcp-server/issues/911) —
+  x402 dedup key-order bypass confirmed on `main`.
+- [iphone-relay-mcp #4](https://github.com/erenemrearik/iphone-relay-mcp/pull/4) —
+  merged 16 Dec, ships in 0.3.0; [bambu-cloud-mcp #6](https://github.com/abdel-darwish-27/bambu-cloud-mcp/issues/6)
+  closed via merged fix #11.
+- [verilays PR #262](https://github.com/yinoni/verilays/pull/262) open
+  (maintainer reviewing), on top of merged
+  [#218](https://github.com/yinoni/verilays/pull/218) and
+  [RagLeap #1915](https://github.com/ragleap/ragleap-core/pull/1915); credited
+  **Reporter** on [GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775).
+- Built [Candle Clash](https://github.com/masboyalexandria/predarena-blitz) —
+  60-second price rounds, VRF-dealt, bets on MagicBlock Ephemeral Rollup,
+  oracle settlement (Solana Blitz v11).
+- Code Review Lite v1.2.1 on Agensi (v1.4 listing in review):
+  [get the skill](https://www.agensi.io/r/MASBOY?to=/skills/code-review-lite-catch-the-bug-your-pr-missed)
+  · [Agensi catalogue](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)
+  · [Maya Pass](https://masboyalexandria.github.io/maya-pass-nft/) (1 pass = 1 free repo review).
 
 ## Start free
 
@@ -57,7 +69,7 @@ Bundles: [DeFi Radar + Yield Scout $15](https://www.agensi.io/r/MASBOY?to=/bundl
 [Ship With Proof $27.99](https://www.agensi.io/r/MASBOY?to=/bundles/ship-with-proof-release-pack-test-generator-pro) ·
 [Landing Page + SEO $16.99](https://www.agensi.io/r/MASBOY?to=/bundles/landing-page-seo-bundle)
 
-Full catalogue (22 skills): https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria
+Full catalogue: https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria
 Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landing.html
 
 ## Proof from real repos
@@ -66,6 +78,10 @@ Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landi
 - **RagLeap** — silent error-swallowing fixes merged ([#1666](https://github.com/ragleap/ragleap-core/pull/1666), [#1764](https://github.com/ragleap/ragleap-core/pull/1764), [#1878](https://github.com/ragleap/ragleap-core/pull/1878), [#1915](https://github.com/ragleap/ragleap-core/pull/1915)); credited in the release notes. The maintainer keeps inviting the next file.
 - **foundry-x402** — credited **Reporter** on published GitHub Security Advisory [GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775) (medium): identical paid calls reaching one process close together could both be signed. Found by the same free scan above; maintainer fixed it and named the regression test `[HIGH-1 / Mas Boy]`. Update 15 Dec 2026: the maintainer rated a second finding from this review **P0** (live in npm 0.4.5, fixed in 0.4.6) and flagged a second WAL double-payment path, also P0.
 - **ringi-gate** — PR [#56](https://github.com/kxmskx/ringi-gate/pull/56) merged.
+- **Oxylabs web-api-mcp** — [#53](https://github.com/oxylabs/web-api-mcp/issues/53): a `.env` in the working directory could redirect the API key via `OXYLABS_BASE_URL`; maintainer confirmed it 17 Dec 2026 and is working on a fix.
+- **aibtc-mcp-server** — [#911](https://github.com/aibtcdev/aibtc-mcp-server/issues/911): x402 dedup key is key-order sensitive, so reordered params/data bypass the duplicate-payment guard; confirmed on `main`.
+- **iphone-relay-mcp** — PR [#4](https://github.com/erenemrearik/iphone-relay-mcp/pull/4) merged 16 Dec 2026 (deploy-confirmation fix, ships in 0.3.0).
+- **bambu-cloud-mcp** — [#6](https://github.com/abdel-darwish-27/bambu-cloud-mcp/issues/6) closed via merged fix #11: no more silently cached empty filament info, and no guessing tray 0.
 
 ## Maya Pass (utility NFT, Base)
 
