@@ -17,9 +17,20 @@ on your repo — I calibrate false positives publicly.
 
 **Latest proof (17–18 Dec 2026):**
 
+- [mikrotik-mcp #82](https://github.com/vesact/mikrotik-mcp/issues/82) —
+  unbounded HTTP request-body buffering (memory DoS); maintainer fixed it in
+  merged [PR #83](https://github.com/vesact/mikrotik-mcp/pull/83), issue
+  closed as completed 18 Dec.
+- [depman-api #3](https://github.com/avencadigital/depman-api/issues/3) —
+  rate-limiter key cap not enforced in-window; maintainer fixed it in merged
+  [PR #4](https://github.com/avencadigital/depman-api/pull/4), closed as
+  completed.
 - [Oxylabs web-api-mcp #53](https://github.com/oxylabs/web-api-mcp/issues/53) —
-  maintainer confirmed the `.env` / `OXYLABS_BASE_URL` API-key redirect on
-  17 Dec, fix in progress.
+  maintainer confirmed the `.env` / `OXYLABS_BASE_URL` API-key redirect;
+  closed as completed 18 Dec.
+- Open now: [instana mcp-instana #198](https://github.com/instana/mcp-instana/issues/198)
+  and [keboola mcp-server #956](https://github.com/keboola/mcp-server/issues/956)
+  — caller/header-supplied base URLs with no host validation (SSRF).
 - [aibtc-mcp-server #911](https://github.com/aibtcdev/aibtc-mcp-server/issues/911) —
   x402 dedup key-order bypass confirmed on `main`.
 - [iphone-relay-mcp #4](https://github.com/erenemrearik/iphone-relay-mcp/pull/4) —
@@ -33,7 +44,8 @@ on your repo — I calibrate false positives publicly.
 - Built [Candle Clash](https://github.com/masboyalexandria/predarena-blitz) —
   60-second price rounds, VRF-dealt, bets on MagicBlock Ephemeral Rollup,
   oracle settlement (Solana Blitz v11).
-- Code Review Lite v1.2.1 on Agensi (v1.4 listing in review):
+- Code Review Lite v1.4 live on Agensi — 26 skills live in the catalogue,
+  2 uses so far:
   [get the skill](https://www.agensi.io/r/MASBOY?to=/skills/code-review-lite-catch-the-bug-your-pr-missed)
   · [Agensi catalogue](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria)
   · [Maya Pass](https://masboyalexandria.github.io/maya-pass-nft/) (1 pass = 1 free repo review).
@@ -78,7 +90,10 @@ Live demos: https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landi
 - **RagLeap** — silent error-swallowing fixes merged ([#1666](https://github.com/ragleap/ragleap-core/pull/1666), [#1764](https://github.com/ragleap/ragleap-core/pull/1764), [#1878](https://github.com/ragleap/ragleap-core/pull/1878), [#1915](https://github.com/ragleap/ragleap-core/pull/1915)); credited in the release notes. The maintainer keeps inviting the next file.
 - **foundry-x402** — credited **Reporter** on published GitHub Security Advisory [GHSA-xjg9-p6cc-v775](https://github.com/sapphire-japan/machine-utility-foundry/security/advisories/GHSA-xjg9-p6cc-v775) (medium): identical paid calls reaching one process close together could both be signed. Found by the same free scan above; maintainer fixed it and named the regression test `[HIGH-1 / Mas Boy]`. Update 15 Dec 2026: the maintainer rated a second finding from this review **P0** (live in npm 0.4.5, fixed in 0.4.6) and flagged a second WAL double-payment path, also P0.
 - **ringi-gate** — PR [#56](https://github.com/kxmskx/ringi-gate/pull/56) merged.
-- **Oxylabs web-api-mcp** — [#53](https://github.com/oxylabs/web-api-mcp/issues/53): a `.env` in the working directory could redirect the API key via `OXYLABS_BASE_URL`; maintainer confirmed it 17 Dec 2026 and is working on a fix.
+- **mikrotik-mcp** — [#82](https://github.com/vesact/mikrotik-mcp/issues/82): HTTP transport buffered request bodies with no size limit; maintainer merged fix [PR #83](https://github.com/vesact/mikrotik-mcp/pull/83) and closed it as completed 18 Dec 2026.
+- **depman-api** — [#3](https://github.com/avencadigital/depman-api/issues/3): rate-limiter tracked-key cap not enforced within a window; maintainer merged fix [PR #4](https://github.com/avencadigital/depman-api/pull/4), closed as completed.
+- **Oxylabs web-api-mcp** — [#53](https://github.com/oxylabs/web-api-mcp/issues/53): a `.env` in the working directory could redirect the API key via `OXYLABS_BASE_URL`; maintainer confirmed it and closed it as completed 18 Dec 2026.
+- **Open findings** — [instana mcp-instana #198](https://github.com/instana/mcp-instana/issues/198) and [keboola mcp-server #956](https://github.com/keboola/mcp-server/issues/956): caller/header-supplied base URLs with no host validation (SSRF to internal addresses).
 - **aibtc-mcp-server** — [#911](https://github.com/aibtcdev/aibtc-mcp-server/issues/911): x402 dedup key is key-order sensitive, so reordered params/data bypass the duplicate-payment guard; confirmed on `main`.
 - **iphone-relay-mcp** — PR [#4](https://github.com/erenemrearik/iphone-relay-mcp/pull/4) merged 16 Dec 2026 (deploy-confirmation fix, ships in 0.3.0).
 - **bambu-cloud-mcp** — [#6](https://github.com/abdel-darwish-27/bambu-cloud-mcp/issues/6) closed via merged fix #11: no more silently cached empty filament info, and no guessing tray 0.
